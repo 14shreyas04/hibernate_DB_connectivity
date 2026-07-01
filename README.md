@@ -93,9 +93,3 @@ Through this project, I learned:
 - Entity Relationships
 - Maven project management
 - MySQL integration
-
----
-
-## 📜 License
-
-This project is created for learning and educational purposes.
